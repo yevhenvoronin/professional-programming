@@ -4,6 +4,8 @@ from sqlalchemy.orm import sessionmaker
 from sqlalchemy.ext.declarative import declarative_base
 
 
+import utils.transport
+import utils.session
 engine = create_engine("sqlite:///:memory:", echo=True)
 Session = sessionmaker(bind=engine)
 Base = declarative_base()
